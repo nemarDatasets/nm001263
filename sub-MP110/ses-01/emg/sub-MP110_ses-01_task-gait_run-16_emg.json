@@ -1,0 +1,21 @@
+{
+  "TaskName": "gait",
+  "Manufacturer": "TMSi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 73.099,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 16,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Porti",
+  "TaskDescription": "Lower-limb gait-related activities (sitting, standing, level walking, turns, stair ascent/descent, ramp ascent/descent, uneven terrain, and stepping tasks).",
+  "EMGPlacementSchemeDescription": "SENIAM guidelines (Schulte et al., 2022)"
+}

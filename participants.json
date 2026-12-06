@@ -1,0 +1,34 @@
+{
+  "participant_id": {
+    "Description": "Anonymized upstream MyPredict participant code (MP1xx, MP2xx, MP3xx)."
+  },
+  "cohort": {
+    "Description": "MyPredict sub-cohort (MyPredict1, MyPredict2, or MyPredict3)."
+  },
+  "sessions": {
+    "Description": "Number of measurement days recorded for the participant."
+  },
+  "sex": {
+    "Description": "Participant biological sex.",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age.",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Participant height.",
+    "Units": "cm"
+  },
+  "weight_kg": {
+    "Description": "Participant body weight.",
+    "Units": "kg"
+  },
+  "duration_hours": {
+    "Description": "Total converted labeled sEMG recording duration.",
+    "Units": "h"
+  }
+}

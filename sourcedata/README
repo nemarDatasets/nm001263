@@ -1,0 +1,4 @@
+# Upstream Source Inventory (4TU.ResearchData doi:10.4121/20418720)
+
+- Converted all 10 MyPredict 1 subjects (`MP101.hdf5`..`MP110.hdf5`, 16-channel 1000 Hz bipolar lower-limb sEMG + sample-wise `Label`).
+- `MyPredict 2` (`MP201`..`MP235`, 64-channel multi-array `EMG_Right_MA` + optical kinematics without `Time` vectors) and `MyPredict 3` (`MP301`..`MP310`, multi-day cohort) remain at the upstream 4TU.ResearchData deposit.

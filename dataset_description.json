@@ -1,0 +1,29 @@
+{
+  "Name": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "R.V. Schulte",
+    "M. Zondag",
+    "J.H. Buurke",
+    "E.C. Prinsen"
+  ],
+  "HowToAcknowledge": "Please cite Schulte et al. (2022) Data in Brief / Journal of NeuroEngineering and Rehabilitation / 4TU.ResearchData doi:10.4121/20418720.",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.4121/20418720",
+      "DOI": "10.4121/20418720"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MyPredict HDF5 conversion pipeline (nemar-digestion-framework)",
+      "Description": "Converted lower-limb sEMG channels and sample-wise gait activity labels from 4TU.ResearchData HDF5 archives into BIDS EMG format."
+    }
+  ],
+  "EthicsApprovals": [
+    "The protocol was reviewed and approved by Medical research Ethics Committees United (MEC-U) Nieuwegein, Netherlands. The participants provided their written informed consent to participate in this study."
+  ]
+}

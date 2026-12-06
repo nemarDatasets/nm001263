@@ -1,0 +1,17 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG_Left_BF	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_GM	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_Gmax	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_Gmed	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_RF	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_ST	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_TA	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Left_VL	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_BF	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_GM	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_Gmax	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_Gmed	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_RF	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_ST	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_TA	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a
+EMG_Right_VL	EMG	uV	n/a	n/a	ElectroMyoGram	1000.0	good	n/a

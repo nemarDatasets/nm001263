@@ -1,0 +1,11 @@
+participant_id	cohort	sessions	sex	age	height_cm	weight_kg	duration_hours
+sub-MP101	MyPredict1	1	M	23	186	71	0.7198
+sub-MP102	MyPredict1	1	M	27	188	99	0.7300
+sub-MP103	MyPredict1	1	F	23	161	64	1.0371
+sub-MP104	MyPredict1	1	F	25	177	62	0.5377
+sub-MP105	MyPredict1	1	M	25	188	78	0.7205
+sub-MP106	MyPredict1	1	M	22	184	84	0.4759
+sub-MP107	MyPredict1	1	M	23	194	84	0.8635
+sub-MP108	MyPredict1	1	M	24	183	81	0.8246
+sub-MP109	MyPredict1	1	M	23	183	76	0.7238
+sub-MP110	MyPredict1	1	F	21	192	70	0.7898

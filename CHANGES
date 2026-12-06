@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Converted MyPredict lower-limb sEMG HDF5 trials from 4TU.ResearchData doi:10.4121/20418720 (CC-BY-4.0) into BIDS EMG format.
