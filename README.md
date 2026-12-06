@@ -1,7 +1,7 @@
 # Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)
 
 Source repository: https://doi.org/10.4121/20418720 (DOI: 10.4121/20418720). Licence: CC-BY-4.0.
-Associated publication: Schulte et al. (2022), Journal of NeuroEngineering and Rehabilitation, PMC8573095.
+Associated publication: Schulte et al. (2022), Journal of NeuroEngineering and Rehabilitation, 10.3389/frobt.2021.710806.
 
 This derivative BIDS EMG dataset contains 1000 Hz bipolar surface EMG recordings (`10` able-bodied participants, `7.4227` hours total across labeled gait trials) from lower-limb muscles (`EMG_Left_*` and `EMG_Right_*`: BF, GM, Gmax, Gmed, RF, ST, TA, VL) during level walking, turning, stair ascent/descent, ramp ascent/descent, uneven terrain walking, and stepping transitions.
 
@@ -16,3 +16,7 @@ Each HDF5 trial (`Trial_YY`) in each measurement day (`Day_X` -> `ses-XX`) is ex
 
 ## Ethics
 The protocol was reviewed and approved by Medical research Ethics Committees United (MEC-U) Nieuwegein, Netherlands. The participants provided their written informed consent to participate in this study.
+
+## Recording Duration Note
+
+Raw sample duration totals 7.4227 h across 350 trials, which equals 7.466667 h in EDF headers due to standard EDF 1-second data-record padding.
