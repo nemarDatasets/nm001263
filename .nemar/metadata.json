@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "R.V. Schulte": {},
+    "M. Zondag": {},
+    "J.H. Buurke": {},
+    "E.C. Prinsen": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.4121/20418720",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001263",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001263",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "823 MB (352 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS-formatted derivative dataset of 1000 Hz bipolar surface EMG recordings from lower-limb muscles of 10 able-bodied participants, totaling about 7.4 hours of labeled gait trials. Activities include level walking, turning, stair and ramp ascent/descent, uneven terrain walking, and stepping transitions. Sample-wise activity labels are preserved as event annotations to support activity prediction research for prosthetic control.",
+  "methods_description": "Bipolar surface EMG was recorded at 1000 Hz from eight muscles per leg (BF, GM, Gmax, Gmed, RF, ST, TA, VL) across multiple measurement days. Each HDF5 trial was converted to an independent BIDS EMG run with sample-wise gait activity labels exported as events.tsv annotations.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Artificial Limbs",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "activity prediction"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "prosthetics"
+    },
+    {
+      "term": "locomotion"
+    },
+    {
+      "term": "human activity recognition"
+    }
+  ],
+  "source_hash": "fce948958b0ca119f08e2486c8c1435d403fee39c1864090d4b8461b75582a01"
+}
