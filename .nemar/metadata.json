@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
-  "description": "A BIDS-formatted derivative of the MyPredict database, containing 1000 Hz bipolar surface EMG from eight lower-limb muscles per leg in 10 able-bodied participants. Recordings cover level walking, turning, stair and ramp ascent/descent, uneven terrain walking, and stepping transitions. Sample-wise gait activity labels are preserved as event annotations to support activity prediction and lower-limb pattern recognition research.",
-  "methods_description": "Bipolar surface EMG was recorded at 1000 Hz from lower-limb muscles (BF, GM, Gmax, Gmed, RF, ST, TA, VL) on both legs, giving 16 channels. Trials from each measurement day were exported from HDF5 archives as independent BIDS EMG runs with sample-wise activity label transitions stored in events.tsv files.",
+  "title": "Roessingh Research &amp; Development-MyLeg database for activity prediction (MyPredict)",
+  "description": "A BIDS-formatted derivative dataset of 1000 Hz bipolar surface EMG recorded from eight lower-limb muscles per leg in 10 able-bodied participants (MyPredict1 cohort, about 7.4 hours across 350 trials). Recordings cover level walking, turning, stair and ramp ascent/descent, uneven terrain walking and stepping transitions. Sample-wise gait activity labels are preserved as event annotations, supporting activity prediction and prosthesis control research.",
+  "methods_description": "Bipolar surface EMG was sampled at 1000 Hz from 16 channels (BF, GM, Gmax, Gmed, RF, ST, TA, VL on left and right legs) over multiple measurement days. Each HDF5 trial was converted to an independent BIDS EMG run, with label transitions exported as events.tsv annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "surface EMG"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "gait"
     },
     {
       "term": "activity recognition"
@@ -74,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a716e0add89464d87f893ba312e2c16f01a032d0df51e145e117b6a9acca6ce1"
+  "source_hash": "3b9e048bbfdc041ab9970cf1aec01b535a4361f00d77213280038a84ec4b61b8"
 }
