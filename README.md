@@ -20,3 +20,8 @@ The protocol was reviewed and approved by Medical research Ethics Committees Uni
 ## Recording Duration Note
 
 Raw sample duration totals 7.4227 h across 350 trials, which equals 7.466667 h in EDF headers due to standard EDF 1-second data-record padding.
+
+## Recording Setup & File Organization
+- Channels: 16 channels per recording.
+- dataset_description.json, participants.tsv, CHANGES, README.md
+- sub-*/: BIDS-formatted subject directories with recordings and sidecars.
