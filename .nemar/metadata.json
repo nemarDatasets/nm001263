@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
-  "description": "A BIDS EMG derivative of the Roessingh Research & Development-MyLeg (MyPredict) database, containing 1000 Hz bipolar surface EMG from eight lower-limb muscles per leg in 10 able-bodied participants. Recordings cover level walking, turning, stair and ramp ascent/descent, uneven terrain walking, and stepping transitions, with sample-wise gait activity labels preserved as event annotations. The data support activity prediction and lower-limb pattern recognition research.",
-  "methods_description": "Bipolar surface EMG was recorded at 1000 Hz from lower-limb muscles (BF, GM, Gmax, Gmed, RF, ST, TA, VL) bilaterally across multiple measurement days. Each HDF5 trial was exported as an independent BIDS EMG run, with sample-wise activity label transitions converted to events.tsv annotations. Conversion used MNE-BIDS export to EDF.",
+  "description": "A BIDS-formatted derivative of the MyPredict database, containing 1000 Hz bipolar surface EMG from eight lower-limb muscles per leg in 10 able-bodied participants. Recordings cover level walking, turning, stair and ramp ascent/descent, uneven terrain walking, and stepping transitions. Sample-wise gait activity labels are preserved as event annotations to support activity prediction and lower-limb pattern recognition research.",
+  "methods_description": "Bipolar surface EMG was recorded at 1000 Hz from lower-limb muscles (BF, GM, Gmax, Gmed, RF, ST, TA, VL) on both legs, giving 16 channels. Trials from each measurement day were exported from HDF5 archives as independent BIDS EMG runs with sample-wise activity label transitions stored in events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,7 +19,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
+      "term": "surface EMG"
     },
     {
       "term": "Gait",
@@ -27,10 +27,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
-      "term": "lower limb"
+      "term": "activity recognition"
     },
     {
-      "term": "activity recognition"
+      "term": "lower limb"
     },
     {
       "term": "prosthetics"
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8f31a7cc054c237cc0c9e011582044cadaf495ee87680661971ce86c6eb93214"
+  "source_hash": "a716e0add89464d87f893ba312e2c16f01a032d0df51e145e117b6a9acca6ce1"
 }
