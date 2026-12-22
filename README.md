@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001263-blue)](https://doi.org/10.82901/nemar.nm001263)
+
 # Roessingh Research &amp; Development-MyLeg database for activity prediction (MyPredict)
 
 Source repository: https://doi.org/10.4121/20418720 (DOI: `10.4121/20418720`). Licence: `CC-BY-4.0` (see `LICENSE`).
