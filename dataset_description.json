@@ -1,6 +1,6 @@
 {
-  "Name": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
-  "Version": "1.0.2",
+  "Name": "Roessingh Research &amp; Development-MyLeg database for activity prediction (MyPredict)",
+  "Version": "1.0.3",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",

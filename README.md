@@ -1,4 +1,4 @@
-# Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)
+# Roessingh Research &amp; Development-MyLeg database for activity prediction (MyPredict)
 
 Source repository: https://doi.org/10.4121/20418720 (DOI: `10.4121/20418720`). Licence: `CC-BY-4.0` (see `LICENSE`).
 Associated publication: Schulte et al. (2021), *Frontiers in Robotics and AI*, `10.3389/frobt.2021.710806` (https://doi.org/10.3389/frobt.2021.710806).
@@ -24,7 +24,7 @@ The protocol was reviewed and approved by Medical research Ethics Committees Uni
 
 ## Recording Setup & Directory Layout
 - Subjects: `10` (`sub-MP101`..`sub-MP110`); Sessions: `10` (`ses-01` per subject); Recordings: `350` EDF files (`16` EMG channels per recording at `1000.0 Hz`).
-- `dataset_description.json`: BIDS dataset metadata (`Version: 1.0.2`, `License: CC-BY-4.0`).
+- `dataset_description.json`: BIDS dataset metadata (`Version: 1.0.3`, `License: CC-BY-4.0`).
 - `CHANGES`, `LICENSE`, `README.md`: release notes, official `CC-BY-4.0` license text, and documentation.
 - `participants.tsv`, `participants.json`: participant demographics table (`10` rows) and column descriptions.
 - `sourcedata/README`: upstream inventory note documenting `MyPredict 1`, `MyPredict 2`, and `MyPredict 3`.
