@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)",
-  "description": "A BIDS EMG derivative of the MyPredict 1 cohort from the Roessingh Research & Development-MyLeg database. It contains 350 recordings from 10 able-bodied participants, each with 16 bipolar lower-limb surface EMG channels sampled at 1000 Hz. Recordings cover walking, turning, stair and ramp locomotion, uneven terrain and stepping transitions. Sample-wise gait activity labels are preserved as event annotations, supporting activity prediction and pattern recognition research.",
-  "methods_description": "Surface EMG was recorded bilaterally from 8 lower-limb muscles (BF, GM, Gmax, Gmed, RF, ST, TA, VL) at 1000 Hz while participants performed gait activities. The original HDF5 archives from 4TU.ResearchData were converted to EDF with BIDS EMG sidecar files. Each trial was exported as an independent run, and sample-wise activity labels were converted to events.tsv annotations using a 19-label integer mapping.",
+  "title": "Roessingh Research &amp; Development-MyLeg database for activity prediction (MyPredict)",
+  "description": "A BIDS-EMG derivative of the MyPredict 1 cohort from the Roessingh Research & Development MyLeg database, containing 16-channel bipolar lower-limb surface EMG from 10 able-bodied participants. Recordings were sampled at 1000 Hz during level walking, turning, stair and ramp locomotion, uneven terrain walking, and stepping transitions. Sample-wise gait activity labels are preserved as event annotations to support activity prediction and pattern recognition research.",
+  "methods_description": "Lower-limb sEMG (16 bipolar channels: BF, GM, Gmax, Gmed, RF, ST, TA, VL on left and right) was recorded at 1000 Hz across 350 trials in one session per participant. HDF5 archives from 4TU.ResearchData were converted to EDF with BIDS EMG sidecar files, and sample-wise activity labels were converted to events.tsv annotations with a canonical 19-label mapping.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,16 +22,15 @@
       "term": "EMG"
     },
     {
-      "term": "gait activity recognition"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "activity recognition"
     },
     {
       "term": "lower limb"
-    },
-    {
-      "term": "locomotion"
-    },
-    {
-      "term": "activity prediction"
     },
     {
       "term": "prosthetics"
@@ -75,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4734e7eebc68a16deb1812206ba9422309bc2b9316bc05855a90e3bdb3c51534"
+  "source_hash": "7952d29541bb9ee7e0944c9bd9ddb83393959a856f119565aac158d02ee4390d"
 }
