@@ -1,27 +1,32 @@
 # Roessingh Research & Development-MyLeg database for activity prediction (MyPredict)
 
-Source repository: https://doi.org/10.4121/20418720 (DOI: 10.4121/20418720). Licence: CC-BY-4.0.
-Associated publication: Schulte et al. (2021), Frontiers in Robotics and AI, 10.3389/frobt.2021.710806. This deposit contains the MyPredict1 cohort (10 able-bodied participants).
+Source repository: https://doi.org/10.4121/20418720 (DOI: `10.4121/20418720`). Licence: `CC-BY-4.0` (see `LICENSE`).
+Associated publication: Schulte et al. (2021), *Frontiers in Robotics and AI*, `10.3389/frobt.2021.710806` (https://doi.org/10.3389/frobt.2021.710806).
 
-This derivative BIDS EMG dataset contains 1000 Hz bipolar surface EMG recordings (`10` able-bodied participants, `7.4227` hours total across labeled gait trials) from lower-limb muscles (`EMG_Left_*` and `EMG_Right_*`: BF, GM, Gmax, Gmed, RF, ST, TA, VL) during level walking, turning, stair ascent/descent, ramp ascent/descent, uneven terrain walking, and stepping transitions.
+## Cohort & Dataset Scope
+This derivative BIDS EMG deposit converts the **MyPredict 1** cohort (`10` able-bodied participants: `sub-MP101` through `sub-MP110`; `1` session `ses-01` per subject = `10` sessions total; `350` EDF recordings total) from `MP101.hdf5`..`MP110.hdf5` in 4TU.ResearchData (`doi:10.4121/20418720`, Version 1). Each recording contains `16` bipolar surface EMG channels (`EMG_Left_*` and `EMG_Right_*`: BF, GM, Gmax, Gmed, RF, ST, TA, VL) sampled at `1000.0 Hz` during level walking, turning, stair ascent/descent, ramp ascent/descent, uneven terrain walking, and stepping transitions (`7.4227 h` signal duration across 350 trials; `7.466667 h` in EDF headers due to EDF 1-second record padding).
 
-## Scope
-Each HDF5 trial (`Trial_YY`) in each measurement day (`Day_X` -> `ses-XX`) is exported as an independent BIDS `emg` run (`task-gait_run-YY`) with sample-wise `Label` transitions preserved as `*_events.tsv` annotations. EDF `prefiltering` (`HP:0.0Hz LP:500.0Hz N:50.0Hz`) reflects the MNE-BIDS export Nyquist/line-frequency placeholder (`*_channels.tsv` `low_cutoff`/`high_cutoff` = `n/a`).
+The other two cohorts in the upstream 4TU.ResearchData release—**MyPredict 2** (`MP201`..`MP235`, 64-channel multi-array EMG plus optical kinematics) and **MyPredict 3** (`MP301`..`MP310`, multi-day cohort)—are omitted from this BIDS deposit and remain available at `doi:10.4121/20418720` (see `sourcedata/README`).
 
-## Label Key
-- `sitting` (0), `standing` (1), `walking` (2), `turning` (2.1), `stair_ascent` (3), `stair_descent` (4), `ramp_ascent` (5), `ramp_descent` (6), `uneven_terrain_walking` (7), `uneven_terrain_grass` (7.1), `uneven_terrain_track3_mid` (7.2), `uneven_terrain_track3_end` (7.3), `diagonal_step_*` (8.1-8.4), `small_steps_*` (8.5-8.8), `lying_down` (9), `between_tracks` (-2), `data_error` (-1).
+## Conversion Scope
+Each HDF5 trial (`Trial_YY`) in each measurement day (`Day_X` -> `ses-01`) is exported as an independent BIDS `emg` run (`task-gait_run-YY`) with sample-wise `Label` transitions preserved as `*_events.tsv` annotations. EDF `prefiltering` (`HP:0.0Hz LP:500.0Hz N:50.0Hz`) reflects the MNE-BIDS export Nyquist/line-frequency placeholder (`*_channels.tsv` `low_cutoff`/`high_cutoff` = `n/a`).
+
+## Event Label Key
+All `350` `*_events.tsv` and `*_events.json` files use a canonical 1-to-1 integer mapping (`value` `1`–`19`) for the 19 gait activity `trial_type` labels present across `MyPredict 1`:
+- `1`: `sitting` (upstream HDF5 code `0`), `2`: `standing` (`1`), `3`: `walking` (`2`), `4`: `turning` (`2.1`), `5`: `stair_ascent` (`3`), `6`: `stair_descent` (`4`), `7`: `ramp_ascent` (`5`), `8`: `ramp_descent` (`6`), `9`: `uneven_terrain_walking` (`7`), `10`: `diagonal_step_back_left` (`8.1`), `11`: `diagonal_step_back_right` (`8.2`), `12`: `diagonal_step_front_left` (`8.3`), `13`: `diagonal_step_front_right` (`8.4`), `14`: `small_steps_back` (`8.5`), `15`: `small_steps_front` (`8.6`), `16`: `small_steps_left` (`8.7`), `17`: `small_steps_right` (`8.8`), `18`: `between_tracks` (`-2`), `19`: `data_error` (`-1`).
+*(Upstream HDF5 sub-codes `7.1` `uneven_terrain_grass`, `7.2` `uneven_terrain_track3_mid`, `7.3` `uneven_terrain_track3_end`, and `9` `lying_down` do not occur in the 350 `MyPredict 1` recordings.)*
 
 ## Derivatives (NeuralReport QC)
-- `derivatives/neuralreport/`: automated EMG quality control and feasibility summary (`README.md`, `dataset_description.json`, sanitized inline-SVG `report.html`, and `summary.json`) generated during curation by `nemar-digestion-framework`.
+- `derivatives/neuralreport/`: automated EMG quality control and feasibility summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the `350` EDF recordings (`10` subjects, `16` channels at `1000.0 Hz`, `7.4667` EDF hours).
 
 ## Ethics
 The protocol was reviewed and approved by Medical research Ethics Committees United (MEC-U) Nieuwegein, Netherlands. The participants provided their written informed consent to participate in this study.
 
-## Recording Duration Note
-
-Raw sample duration totals 7.4227 h across 350 trials, which equals 7.466667 h in EDF headers due to standard EDF 1-second data-record padding.
-
-## Recording Setup & File Organization
-- Channels: 16 channels per recording.
-- dataset_description.json, participants.tsv, CHANGES, README.md
-- sub-*/: BIDS-formatted subject directories with recordings and sidecars.
+## Recording Setup & Directory Layout
+- Subjects: `10` (`sub-MP101`..`sub-MP110`); Sessions: `10` (`ses-01` per subject); Recordings: `350` EDF files (`16` EMG channels per recording at `1000.0 Hz`).
+- `dataset_description.json`: BIDS dataset metadata (`Version: 1.0.2`, `License: CC-BY-4.0`).
+- `CHANGES`, `LICENSE`, `README.md`: release notes, official `CC-BY-4.0` license text, and documentation.
+- `participants.tsv`, `participants.json`: participant demographics table (`10` rows) and column descriptions.
+- `sourcedata/README`: upstream inventory note documenting `MyPredict 1`, `MyPredict 2`, and `MyPredict 3`.
+- `sub-MP101/`..`sub-MP110/`: `ses-01/emg/` directories containing `*_emg.edf`, `*_emg.json`, `*_channels.tsv`, `*_events.tsv`, `*_events.json`, and `ses-01` `*_scans.tsv`.
+- `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, `summary.json`.

@@ -1,5 +1,9 @@
-1.0.1 2026-12-06
+1.0.2	2026-12-22
+  - Removed HTML ampersand entity in dataset_description.json Name, standardized HowToAcknowledge citation to Schulte et al. (2021) Frontiers in Robotics and AI (10.3389/frobt.2021.710806), scrubbed internal pipeline name in GeneratedBy and README.md.
+  - Standardized 1-to-1 integer event value mapping (1-19) across all 350 *_events.tsv and *_events.json files, added official CC-BY-4.0 LICENSE, and updated README.md cohort scope and Directory Layout.
+
+1.0.1	2026-12-06
   - Linked DataCite-referenced companion paper doi:10.3389/frobt.2021.710806, set SourceDatasets Version to 1, updated EMG Manufacturer to Delsys across 350 sidecars, and reconciled EDF 1-s padded duration (7.466667 h vs 7.4227 h).
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Converted MyPredict lower-limb sEMG HDF5 trials from 4TU.ResearchData doi:10.4121/20418720 (CC-BY-4.0) into BIDS EMG format.

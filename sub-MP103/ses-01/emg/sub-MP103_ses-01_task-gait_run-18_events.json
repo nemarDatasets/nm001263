@@ -11,9 +11,51 @@
         "Description": "The event onset time in number of sampling points.First sample is 0."
     },
     "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
+        "Description": "Canonical numeric event code mapped 1-to-1 with trial_type across all 350 recordings.",
+        "Levels": {
+            "1": "sitting",
+            "2": "standing",
+            "3": "walking",
+            "4": "turning",
+            "5": "stair ascent",
+            "6": "stair descent",
+            "7": "ramp ascent",
+            "8": "ramp descent",
+            "9": "uneven terrain walking",
+            "10": "diagonal step back left",
+            "11": "diagonal step back right",
+            "12": "diagonal step front left",
+            "13": "diagonal step front right",
+            "14": "small steps back",
+            "15": "small steps front",
+            "16": "small steps left",
+            "17": "small steps right",
+            "18": "between tracks",
+            "19": "data error"
+        }
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "The type, category, or name of the gait activity event.",
+        "Levels": {
+            "sitting": "Gait activity label 'sitting' (canonical numeric value 1).",
+            "standing": "Gait activity label 'standing' (canonical numeric value 2).",
+            "walking": "Gait activity label 'walking' (canonical numeric value 3).",
+            "turning": "Gait activity label 'turning' (canonical numeric value 4).",
+            "stair_ascent": "Gait activity label 'stair ascent' (canonical numeric value 5).",
+            "stair_descent": "Gait activity label 'stair descent' (canonical numeric value 6).",
+            "ramp_ascent": "Gait activity label 'ramp ascent' (canonical numeric value 7).",
+            "ramp_descent": "Gait activity label 'ramp descent' (canonical numeric value 8).",
+            "uneven_terrain_walking": "Gait activity label 'uneven terrain walking' (canonical numeric value 9).",
+            "diagonal_step_back_left": "Gait activity label 'diagonal step back left' (canonical numeric value 10).",
+            "diagonal_step_back_right": "Gait activity label 'diagonal step back right' (canonical numeric value 11).",
+            "diagonal_step_front_left": "Gait activity label 'diagonal step front left' (canonical numeric value 12).",
+            "diagonal_step_front_right": "Gait activity label 'diagonal step front right' (canonical numeric value 13).",
+            "small_steps_back": "Gait activity label 'small steps back' (canonical numeric value 14).",
+            "small_steps_front": "Gait activity label 'small steps front' (canonical numeric value 15).",
+            "small_steps_left": "Gait activity label 'small steps left' (canonical numeric value 16).",
+            "small_steps_right": "Gait activity label 'small steps right' (canonical numeric value 17).",
+            "between_tracks": "Gait activity label 'between tracks' (canonical numeric value 18).",
+            "data_error": "Gait activity label 'data error' (canonical numeric value 19)."
+        }
     }
 }
